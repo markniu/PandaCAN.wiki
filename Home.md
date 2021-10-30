@@ -2,5 +2,7 @@
 
 [Compile&Flash](https://github.com/markniu/PandaZHU/wiki/Compile&Flash-firmware)
 
-2. [Wiring]()
+2. Wiring
+
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/esp/0300.jpg)
 
