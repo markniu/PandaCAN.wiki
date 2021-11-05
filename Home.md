@@ -1,6 +1,7 @@
-1. There are only two main boards(PandaZHU/PandaM4) support this PandaCAN now,so how to compile and configure Marlin code please see thie wiki in PandaZHU
+1. There are 2 boards(PandaZHU/PandaM4) support this PandaCAN now,so how to compile and configure Marlin code please see this wiki in PandaZHU.
 
-[Compile&Flash](https://github.com/markniu/PandaZHU/wiki/Compile&Flash-firmware)
+Download the souce code in this github:https://github.com/markniu/PandaCAN/
+and then [Compile&Flash](https://github.com/markniu/PandaZHU/wiki/Compile&Flash-firmware)
 
 2. Wiring
 
